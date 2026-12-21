@@ -1,0 +1,23 @@
+npx json-server@0.17.4 --watch db.json --port 5000
+cd ~/FSAD(2)
+npx create-react-app employee-client (wait for "Happy hacking!")
+cd employee-client
+npm install axios
+Open src → App.js, press Ctrl + A, Delete, paste Script 2, press Ctrl + S.
+Optional styling: open src → App.css, replace everything with Script 3, and save.
+npm start
+Chrome opens http://localhost:3000
+{
+    "employees": [
+        {
+            "id": 1,
+            "name": "ABCE",
+            "email": "abce@123.com"
+        },
+        {
+            "id": 2,
+            "name": "ABDC",
+            "email": "abdc@123.com"
+        }
+    ]
+}
